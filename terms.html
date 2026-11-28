@@ -8,12 +8,18 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header>
-    <img src="icon.png" alt="LiberaCast logo">
-    <a href="./">LiberaCast</a>
-    <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
-  </header>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="icon.png" alt="">LiberaCast</a>
+    <nav>
+      <a href="./#features">Features</a>
+      <a href="./#download">Download</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+<main class="doc">
 
   <h1>Terms of Service</h1>
   <p class="muted">Last updated: November 28, 2026</p>
@@ -25,7 +31,8 @@
   <p>You may connect only accounts that you own or are authorized to manage, and publish only content you have the rights to. You are responsible for what you publish through LiberaCast.</p>
 
   <h2>3. Platform rules</h2>
-  <p>When you publish to TikTok, YouTube, Instagram or any other platform, you must follow that platform's terms of service and community guidelines (for example the TikTok Terms of Service and Community Guidelines, and the YouTube Terms of Service). LiberaCast uses only the platforms' official APIs.</p>
+  <p>When you publish to TikTok, YouTube, Instagram or any other platform, you must follow that platform's terms of service and community guidelines. LiberaCast uses only the platforms' official APIs.</p>
+  <p>For TikTok this includes the <a href="https://www.tiktok.com/legal/page/global/terms-of-service/en">TikTok Terms of Service</a>, the <a href="https://www.tiktok.com/community-guidelines">Community Guidelines</a>, the <a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en">Music Usage Confirmation</a> and, when you disclose branded content, the <a href="https://www.tiktok.com/legal/page/global/bc-policy/en">Branded Content Policy</a>. For YouTube it includes the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
 
   <h2>4. No warranty</h2>
   <p>LiberaCast is provided "as is", without warranties of any kind. Platforms may change or limit their APIs at any time, which may affect publishing.</p>
@@ -37,9 +44,13 @@
   <p>These terms may be updated; the date at the top shows the latest version.</p>
 
   <h2>7. Contact</h2>
-  <p><a href="https://github.com/callacatella-sketch/liberacast-site/issues">Open an issue on GitHub</a>.</p>
-
-  <footer><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a></footer>
+  <p><a href="https://github.com/callacatella-sketch/liberacast/issues">Open an issue on GitHub</a>.</p>
 </main>
+<footer>
+  <div class="wrap foot">
+    <span>LiberaCast · free software under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a></span>
+    <span><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://github.com/callacatella-sketch/liberacast/issues">Contact / support</a></span>
+  </div>
+</footer>
 </body>
 </html>

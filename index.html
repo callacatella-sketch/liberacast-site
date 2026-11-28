@@ -3,40 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LiberaCast</title>
-<meta name="description" content="LiberaCast: a free, self-hosted tool to multistream and to publish your own videos to your own social accounts.">
+<title>LiberaCast · Free multistreaming and publishing for every creator</title>
+<meta name="description" content="LiberaCast is a free, open-source app for creators: stream live to many platforms at once, turn your streams into clips and publish videos to TikTok, YouTube, Instagram and more from one place.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header>
-    <img src="icon.png" alt="LiberaCast logo">
-    <a href="./">LiberaCast</a>
-    <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
-  </header>
-
-  <h1>Free, self-hosted multistreaming and publishing</h1>
-  <p>LiberaCast is a free, open-source tool that runs on the creator's own computer. It is used by the indie developer of the game <em>SYSTEM_REBOOT</em> (Genesis Bloom Interactive) to:</p>
-  <ul>
-    <li>send one live stream from OBS to several platforms at the same time (YouTube, Twitch, Steam and others);</li>
-    <li>record the live streams and cut short vertical clips from them;</li>
-    <li>publish those clips to the creator's <strong>own</strong> TikTok, Instagram and YouTube accounts, using each platform's official API.</li>
-  </ul>
-
-  <div class="card">
-    <h2 style="margin-top:0">How the platform integrations work</h2>
-    <p>The account owner connects their own accounts through each platform's official login (OAuth). LiberaCast only uploads videos and captions that the owner explicitly selects or schedules. It does not read followers, messages or analytics, and it does not access any account other than the owner's.</p>
-    <p class="muted">TikTok: Login Kit (user.info.basic) to identify the connected account, Content Posting API (video.upload, video.publish) to upload the owner's clips. YouTube: YouTube Data API v3 to upload the owner's videos. Instagram: Instagram Graph API to publish the owner's Reels and Stories.</p>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="icon.png" alt="">LiberaCast</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#tiktok">TikTok</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
   </div>
+</header>
 
-  <h2>In Italiano</h2>
-  <p>LiberaCast è uno strumento gratuito e open source che gira sul computer del creator: trasmette una diretta su più piattaforme e pubblica le clip sui <strong>propri</strong> account social tramite le API ufficiali. Nessun dato passa da server di terze parti.</p>
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">Free · Open source (AGPL-3.0) · Runs on your own computer</p>
+    <h1>Go live everywhere and publish everywhere, without paying a monthly plan.</h1>
+    <p class="lead">LiberaCast is a free app for creators who cannot afford expensive multistreaming and scheduling subscriptions. Send one live stream from OBS to YouTube, Twitch, Kick, Facebook and more at the same time, cut vertical clips from your streams, and publish your videos to TikTok, YouTube Shorts, Instagram Reels and other networks from a single dashboard.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/callacatella-sketch/liberacast/releases/latest">Download LiberaCast</a>
+      <a class="btn" href="https://github.com/callacatella-sketch/liberacast">Source code on GitHub</a>
+    </div>
+    <p class="muted">Windows, macOS and Linux (Node.js 22 and FFmpeg), or Docker on any server. No account with us, no ads, no tracking.</p>
+  </section>
 
-  <footer>
-    Contact: <a href="https://github.com/callacatella-sketch/liberacast-site/issues">open an issue on GitHub</a> ·
-    <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>
-  </footer>
+  <section id="features" class="wrap">
+    <h2>What you can do with it</h2>
+    <div class="grid">
+      <div class="card"><h3>Multistream</h3><p>Point OBS (or any RTMP encoder) at LiberaCast once. It relays your stream to every destination you enable: YouTube, Twitch, Kick, Facebook, Instagram, TikTok Live, X, LinkedIn, Steam or any custom RTMP server. Each destination reconnects on its own if it drops.</p></div>
+      <div class="card"><h3>Browser studio</h3><p>No encoder? Go live from the browser with camera, microphone and screen sharing, with scene layouts.</p></div>
+      <div class="card"><h3>Recordings and clips</h3><p>Every stream can be recorded. Cut clips from the recording and turn them into vertical 9:16 videos (crop or blurred background) ready for Shorts, Reels and TikTok.</p></div>
+      <div class="card"><h3>Publish everywhere</h3><p>Write a post once and send it to TikTok, YouTube, Instagram, Facebook, Threads, X, LinkedIn, Bluesky, Mastodon, Telegram and Discord, with per-platform text and options.</p></div>
+      <div class="card"><h3>Schedule and queue</h3><p>Publish now, pick a date and time, or add posts to a queue with your own weekly time slots. A calendar shows what goes out and when.</p></div>
+      <div class="card"><h3>Unified chat</h3><p>Read Twitch and YouTube chat in one place, inside the dashboard or as an OBS dock and on-screen overlay.</p></div>
+      <div class="card"><h3>Pre-recorded streams</h3><p>Broadcast a recorded video as a live stream, once or on a repeating schedule.</p></div>
+      <div class="card"><h3>Open API</h3><p>A documented REST API with API keys, compatible with existing Upload-Post scripts, for n8n, Make or your own automations.</p></div>
+    </div>
+  </section>
+
+  <section id="how" class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><b>Install</b> LiberaCast on your computer or on a small server (it is a free download).</li>
+      <li><b>Open the dashboard</b> in your browser and create your admin password. Everything stays on your machine.</li>
+      <li><b>Connect your accounts</b> through each platform's official login (OAuth). You only ever connect accounts you own.</li>
+      <li><b>Go live or publish.</b> Stream from OBS to all destinations, or upload a video, choose where it goes and press Publish.</li>
+    </ol>
+  </section>
+
+  <section id="download" class="wrap">
+    <h2>Download and install</h2>
+    <div class="card">
+      <p><b>Windows:</b> install <a href="https://nodejs.org/">Node.js 22+</a> and <a href="https://ffmpeg.org/download.html">FFmpeg</a> (for example <code>winget install OpenJS.NodeJS.LTS Gyan.FFmpeg</code>), download the <a href="https://github.com/callacatella-sketch/liberacast/releases/latest">latest release</a>, unzip it and double-click <code>avvia-windows.cmd</code>. The dashboard opens at <code>http://localhost:8080</code>.</p>
+      <p><b>macOS / Linux:</b> <code>git clone https://github.com/callacatella-sketch/liberacast.git &amp;&amp; cd liberacast &amp;&amp; npm install &amp;&amp; npm start</code></p>
+      <p><b>Docker:</b> <code>docker compose up -d</code> from the repository folder.</p>
+      <p class="muted">The full guide, including how to connect each platform, is in the <a href="https://github.com/callacatella-sketch/liberacast#readme">README</a>.</p>
+    </div>
+  </section>
+
+  <section id="tiktok" class="wrap">
+    <h2>How LiberaCast works with TikTok</h2>
+    <div class="card">
+      <p>LiberaCast uses TikTok's official <b>Login Kit</b> and <b>Content Posting API</b> so creators can publish their own videos to their own TikTok account.</p>
+      <ul>
+        <li><b>Login Kit</b> (<code>user.info.basic</code>): the creator signs in with TikTok to connect their account; LiberaCast shows the connected account's name and avatar.</li>
+        <li><b>Content Posting API</b> (<code>video.publish</code>, <code>video.upload</code>): the creator chooses a video, edits the title, and publishes it directly or sends it to their TikTok inbox as a draft.</li>
+      </ul>
+      <p>Before every post LiberaCast reads the creator's current TikTok settings and shows the account nickname. The creator chooses who can see the video from the options TikTok allows (nothing is preselected), turns comments, Duet and Stitch on only if they want, can disclose commercial content ("Your brand" or "Branded content"), and sees TikTok's Music Usage Confirmation before pressing Publish. LiberaCast never adds watermarks or logos to videos and shows the status of each post after publishing.</p>
+    </div>
+  </section>
+
+  <section id="why" class="wrap">
+    <h2>Why it exists</h2>
+    <p>Multistreaming and multi-platform scheduling are usually sold as monthly subscriptions, with the most useful features locked behind higher tiers. Many small creators, indie developers and small businesses cannot pay for that. LiberaCast does the same core work with free, open-source software that anyone can install, read, change and share.</p>
+    <h2 lang="it">In italiano</h2>
+    <p lang="it">LiberaCast è un'app gratuita e open source per tutti i creator: trasmette una diretta su più piattaforme contemporaneamente, ricava clip verticali dalle dirette e pubblica i video su TikTok, YouTube, Instagram e altri social tramite le loro API ufficiali. Gira sul tuo computer: i tuoi dati non passano da server di terzi.</p>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap foot">
+    <span>LiberaCast · free software under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a></span>
+    <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://github.com/callacatella-sketch/liberacast/issues">Contact / support</a></span>
+  </div>
+</footer>
 </body>
 </html>

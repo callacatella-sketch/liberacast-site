@@ -8,12 +8,18 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header>
-    <img src="icon.png" alt="LiberaCast logo">
-    <a href="./">LiberaCast</a>
-    <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
-  </header>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="icon.png" alt="">LiberaCast</a>
+    <nav>
+      <a href="./#features">Features</a>
+      <a href="./#download">Download</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+<main class="doc">
 
   <h1>Privacy Policy</h1>
   <p class="muted">Last updated: November 28, 2026</p>
@@ -38,6 +44,14 @@
   <h2>Data sent to platforms</h2>
   <p>Content is sent only to the official APIs of the platforms the owner connects (for example TikTok Content Posting API, YouTube Data API, Instagram Graph API), and only when the owner publishes or schedules it. Each platform processes that content under its own privacy policy.</p>
 
+  <h2>TikTok</h2>
+  <p>When a creator connects TikTok, LiberaCast receives from TikTok only what it needs to publish for them:</p>
+  <ul>
+    <li><strong>Login Kit (user.info.basic)</strong>: the account's open ID, display name and avatar, to show which account is connected.</li>
+    <li><strong>Content Posting API (video.publish, video.upload)</strong>: the creator's nickname, username and avatar, the privacy options and interaction settings (comments, Duet, Stitch) allowed for the account and the maximum video length. They are read each time the creator prepares a post, so the choices offered match the account's current TikTok settings.</li>
+  </ul>
+  <p>LiberaCast uploads a video to TikTok only after the creator presses Publish (or schedules the post), with the title, privacy and settings the creator chose. This data stays on the creator's computer and is never sold or shared.</p>
+
   <h2>Retention and deletion</h2>
   <p>All data stays on the owner's computer until the owner deletes it. Disconnecting an account in LiberaCast deletes its tokens. Access can also be revoked at any time from the platform's own settings (for example TikTok: Settings and privacy → Security → Apps and services permissions; Google: myaccount.google.com/permissions).</p>
 
@@ -45,9 +59,13 @@
   <p>LiberaCast is not directed to children and is used only by the owner of the connected accounts.</p>
 
   <h2>Contact</h2>
-  <p>For questions about this policy, <a href="https://github.com/callacatella-sketch/liberacast-site/issues">open an issue on GitHub</a>.</p>
-
-  <footer><a href="./">Home</a> · <a href="terms.html">Terms of Service</a></footer>
+  <p>For questions about this policy, <a href="https://github.com/callacatella-sketch/liberacast/issues">open an issue on GitHub</a>.</p>
 </main>
+<footer>
+  <div class="wrap foot">
+    <span>LiberaCast · free software under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a></span>
+    <span><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://github.com/callacatella-sketch/liberacast/issues">Contact / support</a></span>
+  </div>
+</footer>
 </body>
 </html>
