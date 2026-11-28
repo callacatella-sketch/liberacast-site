@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiberaCast</title>
+<meta name="description" content="LiberaCast: a free, self-hosted tool to multistream and to publish your own videos to your own social accounts.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="LiberaCast logo">
+    <a href="./">LiberaCast</a>
+    <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  </header>
+
+  <h1>Free, self-hosted multistreaming and publishing</h1>
+  <p>LiberaCast is a free, open-source tool that runs on the creator's own computer. It is used by the indie developer of the game <em>SYSTEM_REBOOT</em> (Genesis Bloom Interactive) to:</p>
+  <ul>
+    <li>send one live stream from OBS to several platforms at the same time (YouTube, Twitch, Steam and others);</li>
+    <li>record the live streams and cut short vertical clips from them;</li>
+    <li>publish those clips to the creator's <strong>own</strong> TikTok, Instagram and YouTube accounts, using each platform's official API.</li>
+  </ul>
+
+  <div class="card">
+    <h2 style="margin-top:0">How the platform integrations work</h2>
+    <p>The account owner connects their own accounts through each platform's official login (OAuth). LiberaCast only uploads videos and captions that the owner explicitly selects or schedules. It does not read followers, messages or analytics, and it does not access any account other than the owner's.</p>
+    <p class="muted">TikTok: Login Kit (user.info.basic) to identify the connected account, Content Posting API (video.upload, video.publish) to upload the owner's clips. YouTube: YouTube Data API v3 to upload the owner's videos. Instagram: Instagram Graph API to publish the owner's Reels and Stories.</p>
+  </div>
+
+  <h2>In Italiano</h2>
+  <p>LiberaCast è uno strumento gratuito e open source che gira sul computer del creator: trasmette una diretta su più piattaforme e pubblica le clip sui <strong>propri</strong> account social tramite le API ufficiali. Nessun dato passa da server di terze parti.</p>
+
+  <footer>
+    Contact: <a href="https://github.com/callacatella-sketch/liberacast-site/issues">open an issue on GitHub</a> ·
+    <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>
+  </footer>
+</main>
+</body>
+</html>
